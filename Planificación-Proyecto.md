@@ -33,7 +33,7 @@ Hemos acordado realizar una llamada grupal semanal para:
 
 ## Herramientas a utilizar
 ### Entorno de desarrollo: 
-IntelliJ IDEA
+- IntelliJ IDEA
 ### Lenguaje: Java 21
 ### Framework backend: Spring Framework 6
 ### Framework frontend: Vaadin 24
