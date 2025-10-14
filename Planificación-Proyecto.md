@@ -18,10 +18,10 @@ Como siguiente paso se tomó la configuración del entorno local con: Eclipse, J
 Se asignaron los roles y definición del roadmap, llegamos a un acuerdo sobre la periodicidad de las reuniones y normas de trabajo en grupo.
 Se llevó a cabo la discusión y acuerdo sobre las herramientas tecnológicas a utilizar durante el desarrollo del proyecto y definimos el criterio de finalización de una tarea (Done)
 ## Roles del equipo
-### Álvaro Jaén Seiva: 
-### Víctor Manuel Vidal Molina:
-### Jose Luis Olmo Barberá:
-### Alejandro Rodríguez Vega:
+- Álvaro Jaén Seiva: 
+- Víctor Manuel Vidal Molina:
+- Jose Luis Olmo Barberá:
+- Alejandro Rodríguez Vega:
 
 ## Reuniones del equipo
 Las reuniones del equipo se han acordado realizar utilizando la plataforma Discord.
@@ -34,30 +34,38 @@ Hemos acordado realizar una llamada grupal semanal para:
 ## Herramientas a utilizar
 ### Entorno de desarrollo: 
 - IntelliJ IDEA
-### Lenguaje: Java 21
-### Framework backend: Spring Framework 6
-### Framework frontend: Vaadin 24
-### Control de versiones: GitHub
+### Lenguaje: 
+- Java 21
+### Framework backend: 
+- Spring Framework 6
+### Framework frontend: 
+- Vaadin 24
+### Control de versiones: 
+- GitHub
 ### Modelado y diseño: 
-### Gestión de dependencias: Apache Maven
-### Comunicación interna: Discord
-### Base de datos: MySQL
+- 
+### Gestión de dependencias: 
+- Apache Maven
+### Comunicación interna: 
+- Discord
+### Base de datos: 
+- MySQL
 
 ## Definción de Done
 Los criterios para considerar finalizada una tarea o funcionalidad son los siguientes:
 ### Cumple con los requisitos funcionales
-La tarea satisface los requisitos definidos en los diagramas de caso de uso y especificaciones
+- La tarea satisface los requisitos definidos en los diagramas de caso de uso y especificaciones
 ### Pruebas realizadas exitosamente
-Todas las pruebas unitarias, de integración y funcionales asociadas se han superado
+- Todas las pruebas unitarias, de integración y funcionales asociadas se han superado
 ### El código ha sido revisado
-Una tarea será considerada como finalizada cuando mínimo un integrante del grupo distinto al que realiza el código revisa el mismo
+- Una tarea será considerada como finalizada cuando mínimo un integrante del grupo distinto al que realiza el código revisa el mismo
 ### Seguridad
-La realización de una tarea o funcionalidad no introduce vulnerabilidades ni expone datos sensibles
+- La realización de una tarea o funcionalidad no introduce vulnerabilidades ni expone datos sensibles
 ### Claridad en el código
-El código que desempeña la funcionalidad/tarea es legible, limpio y fácil de mantener por otros miembros del equipo
+- El código que desempeña la funcionalidad/tarea es legible, limpio y fácil de mantener por otros miembros del equipo
 ### Actualización de la documentación del proyecto
-Se deberá actualizar la documentación del proyecto antes de considerar una tarea/funcionalidad como terminada 
+- Se deberá actualizar la documentación del proyecto antes de considerar una tarea/funcionalidad como terminada 
 ### Subir al repositorio
-Antes de marcar una tarea como finalizada, estos cambios deberán ser subidos al repositorio remoto
+- Antes de marcar una tarea como finalizada, estos cambios deberán ser subidos al repositorio remoto
 
 
