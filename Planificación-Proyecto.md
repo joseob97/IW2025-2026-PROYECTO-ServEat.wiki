@@ -32,7 +32,8 @@ Hemos acordado realizar una llamada grupal semanal para:
 - Evaluar el avance del sprint actual y preparar el siguiente
 
 ## Herramientas a utilizar
-### Entorno de desarrollo: IntelliJ IDEA
+### Entorno de desarrollo: 
+IntelliJ IDEA
 ### Lenguaje: Java 21
 ### Framework backend: Spring Framework 6
 ### Framework frontend: Vaadin 24
