@@ -1,179 +1,203 @@
 # Plan de Proyecto ServEat
-## Introducción
-Este proyecto tiene como objetivo principal aplicar las metodologías ágiles y técnicas de ingeniería del software durante el proceso de desarrollo de una plataforma web de gestión integral para locales de comida rápida, que permita optimizar la experiencia del cliente y la gestión interna del negocio.
-El sistema cubrirá: 
-- Front-office (interacción con clientes: pedidos, carta digital, pagos) 
-- Back-office (gestión operativa, menús, análisis de negocio).
-
-El desarrollo seguirá un enfoque SCRUM, con iteraciones cortas y entregas incrementales del producto.
-
-## Método de Desarrollo
-El desarrollo se llevará a cabo mediante la metodología SCRUM, organizando el trabajo en sprints de 2 semanas.
-
-## Inicio del Proyecto
-Durante esta primera fase se han llevado a cabo las siguientes actividades de planificación (en los próximos apartados se profundiza en cada detalle):
-
-### Formación del equipo de trabajo
-Se ha conformado un grupo de cuatro integrantes, distribuyendo los roles en función de las habilidades y capacidades de cada uno de ellos.
-
-### Preparación del entorno de trabajo tanto local como remoto
-Para la preparación del entorno de trabajo hemos empezado por la creación del repositorio GitHub: IW2025-2026-ServEat y hemos habilitado la Wiki como repositorio documental de nuestro proyecto.
-Como siguiente paso se tomó la configuración del entorno local con: IntelliJ IDEA, Java, Spring Framework y Vaadin
-
-### Desarrollo del plan de proyecto
-Se asignaron los roles y definición del roadmap, llegamos a un acuerdo sobre la periodicidad de las reuniones y normas de trabajo en grupo.
-
-Se llevó a cabo la discusión y acuerdo sobre las herramientas tecnológicas a utilizar durante el desarrollo del proyecto y definimos el criterio de finalización de una tarea (Done)
 
 
-## Reuniones del equipo
-Las reuniones del equipo se han acordado realizar utilizando la plataforma Discord.
-Hemos acordado realizar una llamada grupal semanal para:
+## 1. Introducción
+El proyecto **ServEat** tiene como objetivo desarrollar una **plataforma web de gestión integral para locales de comida rápida**, orientada a **optimizar la operativa diaria** y **mejorar la experiencia del cliente**.
+
+La aplicación ofrecerá una **solución modular, accesible y personalizable**, dirigida principalmente a **pequeños restaurantes y negocios de restauración rápida** que desean **digitalizar su gestión** sin depender de herramientas propietarias o de alto coste.
+
+Además, **ServEat** se desarrollará bajo un **enfoque *open-source***, promoviendo la **colaboración comunitaria**, la **transparencia** en el desarrollo y la **mejora continua** a lo largo del ciclo de vida del proyecto.
+
+---
+
+### 2. Miembros del equipo y roles asignados
+- Álvaro Jaén Seiva: 
+- Victor Manuel Vidal Molina: 
+- José Luis Olmo Barberá:
+- Alejandro Rodríguez Vega:
+
+## 3. Contexto y objetivos de negocio
+### Contexto
+- Mercado objetivo: **pequeños restaurantes de comida rápida**.  
+- Problema: falta de soluciones profesionales accesibles y fáciles de usar.  
+- Oportunidad: ofrecer un sistema **open-source, modular y personalizable**, que permita gestionar el negocio y atraer clientes con una versión gratuita inicial.  
+
+### Objetivos de negocio
+1. **Captación de clientes**
+   - Interfaz sencilla e intuitiva.
+   - Versión gratuita con valor inmediato.
+2. **Modelo de monetización**
+   - Servicios premium: módulos avanzados, personalización, soporte técnico.  
+   - Integración con servicios externos (delivery, contabilidad).  
+3. **Estrategia tecnológica**
+   - Código abierto para fomentar colaboración y transparencia.  
+   - Arquitectura modular para ampliar funcionalidades.  
+   - Personalización para adaptarse a cada negocio.  
+
+---
+
+## 4. Objetivos del sistema
+### Front-office (cliente)
+- Carta digital interactiva.  
+- Toma de pedidos en línea y en local.  
+- Pago multi-método.  
+- Seguimiento del estado del pedido.
+- Experiencia intuitiva y rápida.  
+
+### Back-office (gestión operativa)
+- Gestión de pedidos y control de su estado.  
+- Configuración dinámica de menús.  
+- Análisis de negocio y métricas.  
+- Gestión de usuarios y roles.  
+
+---
+
+## 5. Usuarios y perfiles
+- **Cliente final**: Consulta la carta, realiza pedidos y pagos.
+- **Repartidor**: Visualiza pedidos asignados y actualiza su estado de entrega. 
+- **Administrador/Propietario**: Configura menús, analiza métricas y gestiona empleados. 
+- **Cajero**: Gestiona pedidos presenciales, cobros y actualiza estados.  
+
+---
+
+### 6. Método de Desarrollo
+El desarrollo del proyecto ServEat seguirá la metodología ágil SCRUM, centrada en la entrega iterativa e incremental del producto. Este enfoque permite adaptar el desarrollo de forma flexible ante posibles cambios en los requisitos y facilita la mejora continua del sistema a lo largo del tiempo.
+
+SCRUM divide el trabajo en sprints (iteraciones) en concreto las realizaramos cada 2 semanas.
+
+## 7. Tecnologías y herramientas
+| Tipo | Tecnología |
+|------|------------|
+| Lenguaje | Java 21 |
+| Backend | Spring Framework 6 |
+| Frontend | Vaadin 24 |
+| Base de datos | MySQL |
+| Control de versiones | GitHub |
+| Gestión de dependencias | Apache Maven |
+| Comunicación | Discord |
+| Documentación | GitHub Wiki |
+| Modelado | MermaidJS y PlantUML |
+| Automatización | GitHub Actions |
+| Entorno de desarrollo | IntelliJ IDEA |
+
+---
+
+## 8. Definición de "Done"
+Una tarea se considera completada si:
+- Cumple los **requisitos funcionales establecidos**.  
+- Todas las **pruebas** (unitarias, integración y funcionales) son correctas.  
+- El **código ha sido revisado** por otro miembro del equipo.  
+- No genera **vulnerabilidades** ni errores críticos.  
+- El **código es legible y mantenible**.  
+- Se ha actualizado la **Wiki/documentación**.
+- Se sube el **código al repositorio remoto**.  
+
+---
+
+## 9. Reuniones del equipo
+Serán de aproximadamente 20-25 minutos. Se realizarán 2 reuniones por semana.
+- **Lunes**: planificación de tareas y revisión de avances.  
+- **Miércoles**: seguimiento del sprint y resolución de bloqueos.  
+- **Reuniones extras**: según necesidad, coordinadas por Discord.  
+
+Básicamente se busca:
 - Revisar el progreso de las tareas asignadas
 - Coordinar las siguientes actividades
 - Resolver dudas y posibles bloqueos
-- Evaluar el avance del sprint actual y preparar el siguiente
+- Evaluar el avance del sprint actual y preparar el siguiente (este cuando finalice la iteracción)
 
-## Herramientas a utilizar
-### Entorno de desarrollo: 
-- IntelliJ IDEA
-### Lenguaje: 
-- Java 21
-### Framework backend: 
-- Spring Framework 6
-### Framework frontend: 
-- Vaadin 24
-### Control de versiones: 
-- GitHub
-### Modelado y diseño: 
-- 
-### Gestión de dependencias: 
-- Apache Maven
-### Comunicación interna: 
-- Discord
-### Base de datos: 
-- MySQL
+## 10. Roadmap del proyecto
 
-## Definción de Done
-Los criterios para considerar finalizada una tarea o funcionalidad son los siguientes:
-### Cumple con los requisitos funcionales
-- La tarea satisface los requisitos definidos en los diagramas de caso de uso y especificaciones
-### Pruebas realizadas exitosamente
-- Todas las pruebas unitarias, de integración y funcionales asociadas se han superado
-### El código ha sido revisado
-- Una tarea será considerada como finalizada cuando mínimo un integrante del grupo distinto al que realiza el código revisa el mismo
-### Seguridad
-- La realización de una tarea o funcionalidad no introduce vulnerabilidades ni expone datos sensibles
-### Claridad en el código
-- El código que desempeña la funcionalidad/tarea es legible, limpio y fácil de mantener por otros miembros del equipo
-### Actualización de la documentación del proyecto
-- Se deberá actualizar la documentación del proyecto antes de considerar una tarea/funcionalidad como terminada 
-### Subir al repositorio
-- Antes de marcar una tarea como finalizada, estos cambios deberán ser subidos al repositorio remoto
+**Duración total:** _octubre 2025 – enero 2026_  
+**Método:** _SCRUM con iteraciones (sprints) de 2 semanas_
 
-# Plan de Proyecto ServEat
-
-## Índice
-1. [Introducción](#introducción)
-2. [Método de Desarrollo](#método-de-desarrollo)
-3. [Inicio del Proyecto](#inicio-del-proyecto)
-    - [Formación del equipo de trabajo](#formación-del-equipo-de-trabajo)
-    - [Preparación del entorno de trabajo](#preparación-del-entorno-de-trabajo)
-    - [Desarrollo del plan de proyecto](#desarrollo-del-plan-de-proyecto)
-4. [Reuniones del equipo](#reuniones-del-equipo)
-5. [Herramientas a utilizar](#herramientas-a-utilizar)
-6. [Definición de Done](#definición-de-done)
-    - [Cumple con los requisitos funcionales](#cumple-con-los-requisitos-funcionales)
-    - [Pruebas realizadas exitosamente](#pruebas-realizadas-exitosamente)
-    - [Revisión de código](#revisión-de-código)
-    - [Seguridad](#seguridad)
-    - [Claridad en el código](#claridad-en-el-código)
-    - [Actualización de la documentación](#actualización-de-la-documentación-del-proyecto)
-    - [Subida al repositorio](#subir-al-repositorio)
+> **Nota:** Este roadmap tiene un carácter orientativo e informativo. Las fechas, actividades y entregables descritos pueden ajustarse a lo largo del desarrollo según las necesidades reales del equipo, la complejidad de las tareas y el ritmo de avance de cada iteración. Su propósito principal es ofrecer una visión general de la planificación y servir como guía para la organización del trabajo.
 
 ---
 
-## Introducción
-Este proyecto tiene como objetivo principal aplicar **metodologías ágiles** y técnicas de **ingeniería del software** durante el desarrollo de una **plataforma web de gestión integral** para locales de comida rápida. El sistema permitirá optimizar la experiencia del cliente y la gestión interna del negocio.
+### Fase 0 — Inicio del proyecto (Semana 1)
 
-El sistema cubrirá: 
-- **Front-office**: interacción con clientes (pedidos, carta digital, pagos).  
-- **Back-office**: gestión operativa, menús, análisis de negocio.
+**Objetivo:** Preparar el entorno y la planificación.
 
-El desarrollo seguirá un enfoque **SCRUM**, con iteraciones cortas y entregas incrementales del producto.
+**Actividades:**
+- Crear repositorio en GitHub (`IW2025-2026-ServEat`).
+- Configurar la Wiki del proyecto (páginas iniciales).
+- Asignar roles y herramientas de trabajo.
+- Redactar y publicar el Plan de Proyecto.
 
----
-
-## Método de Desarrollo
-El proyecto se desarrollará mediante la metodología **SCRUM**, organizando el trabajo en **sprints de 2 semanas**.
+**Entregable:** `Plan de Proyecto` (Hito 0)
 
 ---
 
-## Inicio del Proyecto
-Durante la primera fase se han realizado las siguientes actividades:
+### Fase 1 — Análisis de requisitos (Semanas 2–3)
 
-### Formación del equipo de trabajo
-- Se conformó un grupo de **cuatro integrantes**.  
-- Los roles se distribuyeron según habilidades y capacidades de cada miembro.
+**Objetivo:** Identificar requisitos, casos de uso y modelos de datos.
 
-### Preparación del entorno de trabajo
-1. **Repositorio GitHub**: Creación del repositorio `IW2025-2026-ServEat` y habilitación de la Wiki para documentación.
-2. **Configuración local**: Instalación de herramientas como:
-   - IntelliJ IDEA
-   - Java 21
-   - Spring Framework 6
-   - Vaadin 24
+**Actividades:**
+- Establecer las principales historias de usuario y seleccionar las que entran en la iteración.
+- Crear diagramas de casos de uso y de clases (Mermaid / PlantUML).
+- Validación interna del backlog y priorización.
 
-### Desarrollo del plan de proyecto
-- Asignación de roles y definición del **roadmap**.  
-- Acuerdo sobre periodicidad de reuniones y normas de trabajo.  
-- Selección de herramientas tecnológicas.  
-- Definición del criterio de finalización de tareas (**Done**).
+**Entregable:** `Documento de Análisis de Requisitos` (Hito 1)
 
 ---
 
-## Reuniones del equipo
-- Se usarán **Discord** para la comunicación.  
-- Se realizarán **llamadas grupales semanales** para:
-  - Revisar progreso de tareas asignadas.  
-  - Coordinar actividades siguientes.  
-  - Resolver dudas o bloqueos.  
-  - Evaluar el avance del sprint y planificar el siguiente.
+### Fase 2 — Diseño y arquitectura (Semanas 4–5)
+
+**Objetivo:** Diseñar la arquitectura del sistema y el prototipo de interfaz.
+
+**Actividades:**
+- Diagramas de arquitectura (componentes, despliegue) y diseño de la base de datos.
+- Mockups y prototipos de interfaz (Vaadin / Figma).
+- Configuración inicial del proyecto Maven y esqueleto del repositorio.
+
+**Entregable:** `Diseño técnico y prototipo funcional` (Hito 2)
 
 ---
 
-## Herramientas a utilizar
-- **Entorno de desarrollo**: IntelliJ IDEA  
-- **Lenguaje**: Java 21  
-- **Framework backend**: Spring Framework 6  
-- **Framework frontend**: Vaadin 24  
-- **Control de versiones**: GitHub  
-- **Gestión de dependencias**: Apache Maven  
-- **Comunicación interna**: Discord  
-- **Base de datos**: MySQL  
+### Fase 3 — Desarrollo (Semanas 6–10)
+
+**Objetivo:** Implementar los módulos principales mediante iteraciones.
+
+**Sprint 1 (Semanas 6–8):**
+- Implementación de la gestión de usuarios y autenticación.
+- Implementación de la gestión del menú, creación de pedidos y flujos de estado.
+- Pruebas unitarias iniciales y configuración de CI.
+
+**Sprint 2 (Semanas 9–10):**
+- Integración de pagos y sistema de notificaciones.
+- Desarrollo del panel de administración y métricas básicas.
+- Pruebas funcionales e integración de componentes.
+
+**Entregables:**
+- `Versión 0.1` (Hito 3)  
+- `Versión 0.2` (Hito 4)
 
 ---
 
-## Definición de Done
-Criterios para considerar finalizada una tarea:
+### Fase 4 — Pruebas y validación (Semanas 11–12)
 
-### Cumple con los requisitos funcionales
-- La tarea satisface los requisitos de los diagramas de caso de uso y especificaciones.
+**Objetivo:** Garantizar la calidad del software y corregir defectos.
 
-### Pruebas realizadas exitosamente
-- Todas las pruebas unitarias, de integración y funcionales se han superado.
+**Actividades:**
+- Ejecución de pruebas unitarias y de integración (JUnit, Mockito Test).
+- Pruebas funcionales.
+- Revisión de código, corrección de errores y verificación de requisitos.
 
-### Revisión de código
-- Al menos un integrante del grupo, distinto al autor, debe revisar el código.
+**Entregable:** `Informe de Pruebas` (Hito 5)
 
-### Seguridad
-- La tarea no introduce vulnerabilidades ni expone datos sensibles.
+---
 
-### Claridad en el código
-- Código legible, limpio y fácil de mantener.
+### Fase 5 — Despliegue y cierre (Semana 13)
 
-### Actualización de la documentación del proyecto
-- La documentación se actualiza antes de marcar la tarea como finalizada.
+**Objetivo:** Desplegar la aplicación, documentarla y preparar la defensa.
 
-### Subir al repositorio
-- Los cambios deben subirse al repositorio remoto antes de considerar la tarea completa.
+**Actividades:**
+- Despliegue en servidor local o remoto.
+- Añadir más datos representativos a la base de datos.
+- Preparación del entorno para la defensa.
+- Redacción de la documentación final.
+
+**Entregable:** `Versión Final y Defensa` (Hito Final — 08/01/2026)
+
+---
