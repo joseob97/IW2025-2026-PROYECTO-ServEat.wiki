@@ -11,10 +11,10 @@ Además, **ServEat** se desarrollará bajo un **enfoque *open-source***, promovi
 ---
 
 ### 2. Miembros del equipo y roles asignados
-- Álvaro Jaén Seiva: 
-- Victor Manuel Vidal Molina: 
-- José Luis Olmo Barberá:
-- Alejandro Rodríguez Vega:
+- Álvaro Jaén Seiva: Scrum Master, Programador, Diseñador Interfaz de Usuario.
+- Victor Manuel Vidal Molina: Arquitecto de Software, Programador, Analista.
+- José Luis Olmo Barberá: Administrador de Sistemas, Programador, Tester.
+- Alejandro Rodríguez Vega: Product Owner, Analista, Diseñador Interfaz de Usuario.
 
 ## 3. Contexto y objetivos de negocio
 ### Contexto
