@@ -27,7 +27,7 @@ Además, **ServEat** se desarrollará bajo un **enfoque *open-source***, promovi
    - Interfaz sencilla e intuitiva.
    - Versión gratuita con valor inmediato.
 2. **Modelo de monetización**
-   - Servicios premium: módulos avanzados, personalización, soporte técnico.  
+   - Servicios premium: módulos avanzados, personalización, soporte técnico, mantenimiento mensual.  
    - Integración con servicios externos (delivery, contabilidad).  
 3. **Estrategia tecnológica**
    - Código abierto para fomentar colaboración y transparencia.  
