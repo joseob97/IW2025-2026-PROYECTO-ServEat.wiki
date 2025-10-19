@@ -201,3 +201,109 @@ Básicamente se busca:
 **Entregable:** `Versión Final y Defensa` (Hito Final — 08/01/2026)
 
 ---
+
+## 10. Guía de Trabajo para la Creación de Historias de Usuario
+
+### Historias de Usuario
+
+Se redactarán en el **lenguaje del usuario** y describen qué debe **construir** o **entregar** el equipo de desarrollo. Por lo tanto, el **objetivo principal**, más que generar una **documentación extensa**, es fomentar la **conversación** y la **colaboración**.
+
+### Refinación progresiva del Product Backlog
+
+El **Product Backlog** se refinará de forma continua, priorizando los **elementos** con mayor probabilidad de desarrollo en los próximos **Sprints**. Esto permitirá prepararse frente a **cambios inesperados** en las **prioridades del producto**.
+
+### División o “Slicing” de Historias de Usuario
+
+Cuando una **historia de usuario** resulte demasiado **amplia** o **compleja**, se dividirá en **partes más pequeñas**.  
+Esto permite **entregar valor al usuario** con mayor frecuencia, obtener **retroalimentación temprana** y **sincronizar mejor** al equipo de trabajo.
+
+Se tendrá en cuenta el **principio de Pareto**, según el cual el **20% de las funcionalidades** puede satisfacer el **80% de las necesidades del usuario**. Por tanto, se priorizará el **valor más relevante** en las primeras entregas.
+
+### Recomendaciones para redactar Historias de Usuario
+
+Se seguirá el modelo de las 3 “C”:
+
+1. **Card (Tarjeta):** la historia debe ser breve, capaz de resumirse en una tarjeta o ficha.  
+2. **Conversation (Conversación):** debe invitar al diálogo entre el equipo y el Product Owner.  
+3. **Confirmation (Confirmación):** debe incluir un mecanismo claro de validación mediante criterios de aceptación o pruebas.
+
+### Crear la Historia de Usuario
+
+El título será breve y comenzará con un verbo en infinitivo, seguido de un complemento que indique la acción principal.
+
+**Verbo + Complemento**
+
+| Correcto | Incorrecto |
+|-----------|-------------|
+| Eliminar usuario inactivo | Detalles del usuario (demasiado genérico) |
+| Cambiar contraseña | Carrito de compras |
+| Publicar post | Configuración del usuario |
+
+Se usará la siguiente estructura estándar:
+
+> Como `<rol o tipo de usuario>`  
+> Quiero `<necesidad o acción>`  
+> Para `<obtener un valor o beneficio>`
+
+**Ejemplo:**
+
+> Como cliente del banco  
+> Quiero cambiar mi contraseña  
+> Para mantener segura mi cuenta
+
+### Ejemplos de Historias de Usuario
+
+| Título | Descripción | Propósito |
+|--------|--------------|------------|
+| Cambiar contraseña | Como cliente del banco quiero cambiar mi contraseña para mantener segura mi cuenta. | Seguridad del usuario |
+| Suscribirse al boletín | Como visitante del sitio web quiero suscribirme a la lista de correo para recibir noticias por email. | Comunicación |
+| Desactivar usuario | Como administrador quiero desactivar un usuario para evitar accesos no autorizados. | Control de acceso |
+| Guardar datos en la nube | Como usuario registrado quiero almacenar mis datos en la nube para acceder desde otros dispositivos. | Accesibilidad |
+
+### Criterios de aceptación
+
+Por ejemplo:
+
+**Título:** Ver lista de productos ordenados por precio  
+**Descripción:** Como cliente de la tienda en línea quiero ver los productos ordenados por precio para encontrar fácilmente las mejores ofertas.
+
+**Criterios de aceptación:**
+- Los productos deben mostrarse de menor a mayor precio por defecto.  
+- Debe ser posible ordenarlos también de mayor a menor.
+
+### Errores a evitar
+
+- “Como usuario, quiero desarrollar la pantalla de la aplicación para gestionar el carrito.”  
+  Esto no es correcto, ya que no describe una necesidad del usuario, sino una tarea técnica.
+
+- “Como usuario, quiero que el botón sea azul y con el texto en mayúsculas.”  
+  Se refiere a aspectos del diseño técnico, no a una funcionalidad ni a un valor para el usuario.
+
+- “Como usuario, quiero que la página web vaya rapidísimo.”  
+  Es una afirmación ambigua y no medible, sin criterios de validación claros.
+
+## 11. Control de Versiones
+
+### Gestión de Versiones
+
+Para la gestión de versiones se empleará una nomenclatura común al momento de realizar los *commits*.  
+
+### Tipos de commits permitidos
+
+- **FEAT:** Incorporación de nuevas funcionalidades o características al sistema.  
+- **FIX:** Solución de errores o fallos detectados en el código.  
+- **PERF:** Mejoras destinadas a optimizar el rendimiento o la eficiencia del software.  
+- **REFACTOR:** Reorganización o depuración del código sin alterar su comportamiento funcional.  
+- **STYLE:** Ajustes relacionados con la presentación o el formato del código (espaciado, indentación, puntuación, etc.), sin afectar la lógica.  
+- **TEST:** Implementación o actualización de pruebas automatizadas para verificar el correcto funcionamiento del sistema.  
+- **DOCS:** Inclusión o modificación de documentación, como archivos README, guías o manuales técnicos.  
+- **BUILD:** Cambios vinculados con el proceso de construcción del proyecto, sus dependencias o la configuración del entorno.  
+- **CI:** Actualizaciones en la configuración o scripts de integración continua.  
+- **CHORE:** Tareas de mantenimiento menores que no modifican el código de producción (por ejemplo, actualización de paquetes o comentarios internos).
+
+### Recomendaciones para redactar commits
+
+- **Usar un lenguaje claro y directo:** Explica brevemente qué se modificó y el motivo del cambio, evitando tecnicismos innecesarios.  
+- **Realizar commits pequeños y específicos:** Cada commit debe enfocarse en una única acción, ya sea una mejora, una corrección o una adición puntual.  
+- **Redactar en modo imperativo:** Utiliza el verbo como una orden o instrucción, por ejemplo: “corrige error de autenticación” o “añade validación de campos”.  
+- **Incluir referencias a tareas o incidencias:** Si corresponde, agrega el número de *issue* asociado (por ejemplo, `#102`).  
