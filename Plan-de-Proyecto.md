@@ -160,13 +160,11 @@ Básicamente se busca:
 **Objetivo:** Implementar los módulos principales mediante iteraciones.
 
 **Sprint 1 (Semanas 6–8):**
-- Implementación de la gestión de usuarios y autenticación.
-- Implementación de la gestión del menú, creación de pedidos y flujos de estado.
+- Implementación de HU básicas
 - Pruebas unitarias iniciales y configuración de CI.
 
 **Sprint 2 (Semanas 9–10):**
-- Integración de pagos y sistema de notificaciones.
-- Desarrollo del panel de administración y métricas básicas.
+- Implementación de HU premiums
 - Pruebas funcionales e integración de componentes.
 
 **Entregables:**
