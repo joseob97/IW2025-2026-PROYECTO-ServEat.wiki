@@ -134,9 +134,9 @@ Básicamente se busca:
 **Objetivo:** Identificar requisitos, casos de uso y modelos de datos.
 
 **Actividades:**
-- Establecer las principales historias de usuario y seleccionar las que entran en la iteración.
+- Establecer las principales historias de usuario básicas.
 - Crear diagramas de casos de uso y de clases (Mermaid / PlantUML).
-- Validación interna del backlog y priorización.
+- Validación interna de las HU básicas del backlog.
 
 **Entregable:** `Documento de Análisis de Requisitos` (Hito 1)
 
@@ -148,8 +148,9 @@ Básicamente se busca:
 
 **Actividades:**
 - Diagramas de arquitectura (componentes, despliegue) y diseño de la base de datos.
-- Mockups y prototipos de interfaz (Vaadin / Figma).
 - Configuración inicial del proyecto Maven y esqueleto del repositorio.
+- Priorización de HU básicas para esta iteracción
+- Mockups y prototipos de interfaz (Vaadin / Figma) de las HU a implementar en esta iteracción.
 
 **Entregable:** `Diseño técnico y prototipo funcional` (Hito 2)
 
