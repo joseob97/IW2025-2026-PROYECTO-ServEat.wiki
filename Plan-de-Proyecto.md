@@ -104,7 +104,7 @@ Básicamente se busca:
 - Revisar el progreso de las tareas asignadas
 - Coordinar las siguientes actividades
 - Resolver dudas y posibles bloqueos
-- Evaluar el avance del sprint actual y preparar el siguiente (este cuando finalice la iteracción)
+- Evaluar el avance del sprint actual y preparar el siguiente (este cuando finalice la iteración)
 
 ## 10. Roadmap del proyecto
 
@@ -149,8 +149,8 @@ Básicamente se busca:
 **Actividades:**
 - Diagramas de arquitectura (componentes, despliegue) y diseño de la base de datos.
 - Configuración inicial del proyecto Maven y esqueleto del repositorio.
-- Priorización de HU básicas para esta iteracción
-- Mockups y prototipos de interfaz (Vaadin / Figma) de las HU a implementar en esta iteracción.
+- Priorización de HU básicas para esta iteración
+- Mockups y prototipos de interfaz (Vaadin / Figma) de las HU a implementar en esta iteración.
 
 **Entregable:** `Diseño técnico y prototipo funcional` (Hito 2)
 
