@@ -2,6 +2,11 @@
 
 
 ## Diagrama de Casos de Uso
+<img width="530" height="1375" alt="casosdeuso" src="https://github.com/user-attachments/assets/3674e76d-c3fa-48a3-a0f8-4ceeac0e1b57" />
+
+
+## Modelo Conceptual de Datos
+<img width="1439" height="761" alt="diagramaclases" src="https://github.com/user-attachments/assets/0fa1a07c-8fe0-4f4d-a1b8-3981ea5b19d3" />
 
 
 ## Requisitos Funcionales como Historias de Usuario (HU Básicas)
