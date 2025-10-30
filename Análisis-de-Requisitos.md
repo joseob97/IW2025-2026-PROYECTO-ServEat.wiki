@@ -1,6 +1,7 @@
 # Análisis de Requisitos
 
 
+## Diagrama de Casos de Uso
 
 
 ## Requisitos Funcionales como Historias de Usuario (HU Básicas)
