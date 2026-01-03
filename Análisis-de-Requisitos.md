@@ -2,7 +2,7 @@
 
 
 ## Diagrama de Casos de Uso
-<img width="530" height="1375" alt="casosdeuso" src="https://github.com/user-attachments/assets/3674e76d-c3fa-48a3-a0f8-4ceeac0e1b57" />
+<img width="1057" height="1408" alt="image" src="https://github.com/user-attachments/assets/0572e4d1-5cd5-4ce0-8a75-ee993a37ca8c" />
 
 
 ## Modelo Conceptual de Datos
