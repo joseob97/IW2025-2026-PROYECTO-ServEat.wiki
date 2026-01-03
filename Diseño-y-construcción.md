@@ -8,6 +8,13 @@ Cada capa tiene una única responsabilidad y se comunica únicamente con la capa
 
 ---
 
+# Modelo C4 - Nivel 1: Contexto
+<img width="1197" height="921" alt="image" src="https://github.com/user-attachments/assets/9f141d73-42a7-4066-8fdd-b5346d9d1337" />
+
+# Modelo C4 - Nivel 2: Contenedores
+<img width="1180" height="1183" alt="image" src="https://github.com/user-attachments/assets/1f6232a9-2a2c-4958-8a80-7323418c2205" />
+
+
 ## Capas principales
 
 ### 1. Capa de Vista (UI) – Vaadin
