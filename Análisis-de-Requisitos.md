@@ -4,7 +4,7 @@
 ## Diagrama de Casos de Uso
 <img width="1057" height="1408" alt="image" src="https://github.com/user-attachments/assets/0572e4d1-5cd5-4ce0-8a75-ee993a37ca8c" />
 
-# Especificación de Casos de Uso - ServEat
+## Especificación de Casos de Uso - ServEat
 
 > **Plataforma de gestión para restaurantes rápidos**
 
