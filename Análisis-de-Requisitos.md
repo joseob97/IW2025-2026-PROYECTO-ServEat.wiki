@@ -948,7 +948,7 @@ Permite ver información del establecimiento.
 
 
 ## Modelo Conceptual de Datos
-<img width="1439" height="761" alt="diagramaclases" src="https://github.com/user-attachments/assets/0fa1a07c-8fe0-4f4d-a1b8-3981ea5b19d3" />
+<img width="2160" height="1394" alt="image" src="https://github.com/user-attachments/assets/6f749243-d42c-4c80-97ed-279fd72e9aa6" />
 
 
 ## Requisitos Funcionales como Historias de Usuario (HU Básicas)
