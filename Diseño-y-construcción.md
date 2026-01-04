@@ -14,6 +14,13 @@ Cada capa tiene una única responsabilidad y se comunica únicamente con la capa
 # Modelo C4 - Nivel 2: Contenedores
 <img width="1180" height="1183" alt="image" src="https://github.com/user-attachments/assets/1f6232a9-2a2c-4958-8a80-7323418c2205" />
 
+# Modelo C4 - Nivel 3: Componentes
+## Diagrama de Componentes - Backend (Servicios)
+<img width="1883" height="1298" alt="image" src="https://github.com/user-attachments/assets/c8b52e41-6878-411b-acd8-b42263c06ec6" />
+
+
+## Diagrama de Componentes - Aplicación Web (Vistas Vaadin)
+<img width="2063" height="895" alt="image" src="https://github.com/user-attachments/assets/5565f247-d88a-4a30-8169-1623453f9da1" />
 
 ## Capas principales
 
