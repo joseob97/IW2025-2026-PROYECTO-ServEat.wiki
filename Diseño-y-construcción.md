@@ -22,6 +22,27 @@ Cada capa tiene una única responsabilidad y se comunica únicamente con la capa
 ## Diagrama de Componentes - Aplicación Web (Vistas Vaadin)
 <img width="2063" height="895" alt="image" src="https://github.com/user-attachments/assets/5565f247-d88a-4a30-8169-1623453f9da1" />
 
+# Modelo C4 - Diagramas de código UML
+
+## Módulo Usuario
+<img width="1024" height="773" alt="image" src="https://github.com/user-attachments/assets/c593038e-0973-4a6c-a1a8-217dc48a37b4" />
+
+## Módulo Menú
+<img width="755" height="1390" alt="image" src="https://github.com/user-attachments/assets/43db7641-8e9e-4977-a01f-4e05d1b1e843" />
+
+## Módulo Pedido
+<img width="1971" height="1592" alt="image" src="https://github.com/user-attachments/assets/801bf40c-d678-4497-8d26-0f1385034305" />
+
+## Módulo Reserva
+<img width="967" height="718" alt="image" src="https://github.com/user-attachments/assets/6267e48b-d0fa-438d-a2cc-340ae758a70c" />
+
+## Módulo Pago
+<img width="908" height="815" alt="image" src="https://github.com/user-attachments/assets/20ac0165-90b0-4a4b-9404-2e9cd864578a" />
+
+## Módulo Caja
+<img width="1237" height="718" alt="image" src="https://github.com/user-attachments/assets/feeb4d8e-2e6b-4d88-acec-dcfed4ac5ff7" />
+
+
 ## Capas principales
 
 ### 1. Capa de Vista (UI) – Vaadin
