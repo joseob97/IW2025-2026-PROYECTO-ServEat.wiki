@@ -42,6 +42,9 @@ Cada capa tiene una única responsabilidad y se comunica únicamente con la capa
 ## Módulo Caja
 <img width="1237" height="718" alt="image" src="https://github.com/user-attachments/assets/feeb4d8e-2e6b-4d88-acec-dcfed4ac5ff7" />
 
+# Diagrama de Arquitectura física
+<img width="2568" height="1081" alt="image" src="https://github.com/user-attachments/assets/9478c352-2582-44b4-9ca9-149cb98220e0" />
+
 
 ## Capas principales
 
