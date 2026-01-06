@@ -71,13 +71,16 @@ SCRUM divide el trabajo en sprints (iteraciones) en concreto las realizaramos ca
 | Lenguaje | Java 21 |
 | Backend | Spring Framework 6 |
 | Frontend | Vaadin 24 |
-| Base de datos | MySQL |
+| Base de datos | PostgreSQL |
+| Contenerización | Docker |
+| Despliegue | Render (PaaS) |
 | Control de versiones | GitHub |
+| Automatización CI/CD | GitHub Actions |
+| Calidad de código | SonarCloud |
 | Gestión de dependencias | Apache Maven |
-| Comunicación | Discord |
 | Documentación | GitHub Wiki |
 | Modelado | MermaidJS y PlantUML |
-| Automatización | GitHub Actions |
+| Comunicación | Discord |
 | Entorno de desarrollo | IntelliJ IDEA |
 
 ---
